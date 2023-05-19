@@ -1,5 +1,9 @@
 import React from "react";
 import { Redirect, Route } from "react-router-dom";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 export function IsUserRedirect({ user, loggedInPath, children, ...rest }) {
   return (
